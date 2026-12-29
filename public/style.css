@@ -1,0 +1,30 @@
+body {
+  background-color: #f8f9fa;
+}
+
+main.container {
+  max-width: 800px;
+  padding-bottom: 30px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.task-card {
+  margin-bottom: 12px;
+}
+
+.task-card p {
+  color: #6c757d;
+  overflow-wrap: anywhere;
+}
+
+.completed-task {
+  text-decoration: line-through;
+  color: #6c757d;
+}
