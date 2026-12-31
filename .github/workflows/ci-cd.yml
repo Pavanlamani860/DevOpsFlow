@@ -1,4 +1,4 @@
-name: DevOpsFlow CI/CD
+name: DevOpsFlow CI-CD
 
 on:
   push:
