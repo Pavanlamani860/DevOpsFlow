@@ -28,6 +28,9 @@ jobs:
       - name: Run automated tests
         run: npm test
 
+      - name: Build Docker image
+        run: docker build -t devopsflow:1.0 .
+
       - name: Login to Docker Hub
         if: github.event_name == 'push'
         env:
